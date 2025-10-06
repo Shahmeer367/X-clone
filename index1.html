@@ -1,0 +1,288 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Plus+Jakarta+Sans%3Awght%40400%3B500%3B700%3B800"
+    />
+
+    <title>Stitch Design</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div
+      class="relative flex size-full min-h-screen flex-col bg-[#101323] dark group/design-root overflow-x-hidden"
+      style='font-family: "Plus Jakarta Sans", "Noto Sans", sans-serif;'
+    >
+      <div class="layout-container flex h-full grow flex-col">
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#21284a] px-10 py-3">
+          <div class="flex items-center gap-8">
+            <div class="flex items-center gap-4 text-white">
+              <div class="size-4">
+                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                    fill="currentColor"
+                  ></path>
+                </svg>
+              </div>
+              <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">ShopSmart</h2>
+            </div>
+            <div class="flex items-center gap-9">
+              <a class="text-white text-sm font-medium leading-normal" href="#">Home</a>
+              <a class="text-white text-sm font-medium leading-normal" href="#">Shop</a>
+              <a class="text-white text-sm font-medium leading-normal" href="#">New Arrivals</a>
+              <a class="text-white text-sm font-medium leading-normal" href="#">Sale</a>
+            </div>
+          </div>
+          <div class="flex flex-1 justify-end gap-8">
+            <label class="flex flex-col min-w-40 !h-10 max-w-64">
+              <div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+                <div
+                  class="text-[#8e99cc] flex border-none bg-[#21284a] items-center justify-center pl-4 rounded-l-xl border-r-0"
+                  data-icon="MagnifyingGlass"
+                  data-size="24px"
+                  data-weight="regular"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"
+                    ></path>
+                  </svg>
+                </div>
+                <input
+                  placeholder="Search"
+                  class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-white focus:outline-0 focus:ring-0 border-none bg-[#21284a] focus:border-none h-full placeholder:text-[#8e99cc] px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                  value=""
+                />
+              </div>
+            </label>
+            <div class="flex gap-2">
+              <button
+                class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 bg-[#21284a] text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5"
+              >
+                <div class="text-white" data-icon="Heart" data-size="20px" data-weight="regular">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32ZM128,206.8C109.74,196.16,32,147.69,32,94A46.06,46.06,0,0,1,78,48c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,147.61,146.24,196.15,128,206.8Z"
+                    ></path>
+                  </svg>
+                </div>
+              </button>
+              <button
+                class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 bg-[#21284a] text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5"
+              >
+                <div class="text-white" data-icon="ShoppingBag" data-size="20px" data-weight="regular">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" viewBox="0 0 256 256">
+                    <path
+                      d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"
+                    ></path>
+                  </svg>
+                </div>
+              </button>
+            </div>
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcMQaDGRJD2DsjtkAa4iTAeAmYgqiTwRxP9XYohnKbuI9uzo54b7eqv9IHgeOyh0vkPVRQMVb3tD_11L4s7J7Ls-ngt9JIYOcFjZK1CEE0eaPXlVrkKGbCeRUN-G6oWZDMTwr5j4T4RlLPyxf6vcWTy-_ZHAKiCZXDF7pf59SZdU4uqNR3UzazWk6Fe5A_7nJx-gEauOLg2fWxTQ9zW12XyHWZZLJOsc-h9RtTv1q5nQ2fXKISSw-gYmJiwaXVmJbfcw4-XAYxtX2o");'
+            ></div>
+          </div>
+        </header>
+        <div class="px-40 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <div class="@container">
+              <div class="@[480px]:px-4 @[480px]:py-3">
+                <div
+                  class="bg-cover bg-center flex flex-col justify-end overflow-hidden bg-[#101323] @[480px]:rounded-xl min-h-[218px]"
+                  style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 25%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAtMQEh9DH2GN9CSqxwW9PlmeQCer2IAWo0ITGbUbaSG_V9Fhx2yqRRoab_As02KkgKTHn7JuoXPD-F3YxjwzzOOY4RHLxSMHttInUUkNXaoq16c9JRBulRYeptwIZCnLaf2AwUIYJB-qqnn4UqtawHoIp6vdBtcf1-a9w4WDFbcfc5rO4vK31JkOnTv47Lbfa_9pGb8bAxG6lGRP3fee3kji6KIpPf3Ccy0VqyhJ0S2Ut1GUu0cGFj0izIAPRE2LddesqYQXRoqDRd");'
+                >
+                  <div class="flex p-4"><p class="text-white tracking-light text-[28px] font-bold leading-tight">Summer Sale: Up to 50% Off</p></div>
+                </div>
+              </div>
+            </div>
+            <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Featured Products</h2>
+            <div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+              <div class="flex items-stretch p-4 gap-3">
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAtDuuaQ56olx_QHIAJoCQkrUtW4UnUKObBq0rICoVtulRKQuKWoqWlKySn0meZ-yzfVu2TfvoggnwRA_oRfEpQJu26h0wllJqfIZYMBuWZBkyzLDZFWqdxfzEsrKyQCyXiIqp_p4KVIElXNVqrkC7-jMrqJo708UIOiYJVsxm24QS9TP_LKaShvfbK_3beqBqiEUjyj8qx8G1xoDTQb3hE5ilttV9O2LVokkkuN-rJftnpfu1q_jzFKZT2KefCpJDKcf4FoS4FjOah");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Summer Dress</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$49.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA0f8meLkoaIP7xFAV2qxJrK2IBiOz7zuBukGJx6hbNwkhUpHAlqF1Y3opj0J4ciEc5r9KO7kfONkyIcYsUvi2J6TZi7oLW3vZ1w7-KIKhJfRcC4kvg1-STRuXOv5-vntaxLd76wJeIbrusp7Q3NYDG1InRI39ja0tDkcrk-gdhdPyiF6laYWUeqi5cytj2hfhh8BVWtVONQ1ikRPOpKBYvo7pPhsfSArM4EGWSq6dB1yYgWcTiSaq5Aqv-k4M26ynlxjxfGNNpEB9b");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Casual Shirt</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$39.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDn3CK6QFIo-y-MacxJeKdRmrxYfN2tkFwS_uoqXb8gpmP5j0f5FEVVt6D85X0WJ-U61vEL6ZyNQMTfJP70LuzQNz_x262BA4idkqcamVpKpAoboq-u-WYxd2YTvMErYNCJYRgvH6N_Y6VmzTADfNOiVmA9NAthMyv0einE3TCTJKJeiLDmh5-7k7Ij8ImpUJgMtz1rF2lluzbGBGJxe2oXYTLemMbP6WGGwOcCBavIhFJ4VO0EmbAcL0JbQBHDqpvY6s3Rf_Luvm-T");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Sunglasses</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$29.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCIJ5Gtegp2qzIgKps16NvVM6nWBjeVBUIcNj_rIkD_3q0quwBA6ePNqGeb-bB7IRi3IeQ67wYIqI5megoM4Nd4wZ7qg9RzvMDHHy7gMul5PiXZ8HXWETkAVgG-SmDQed0JkFWEbMwNdKaEPa1kdPShKIkL-KN0MBhJ8_qLe8bl69WHpfHYxV941sUiOtsTS1u9nbUf47d7pFpfD60pRuRJUh5cbyPKLYyEYWaQ5VVZWzriCFG-mArc_UxgU0NJopHr9VerFkFFA6FK");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Sandals</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$19.99</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">New Arrivals</h2>
+            <div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+              <div class="flex items-stretch p-4 gap-3">
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArZRRD5YB7d4JK7QUidj-4fGeJvb6OZ0Qz1gKRKxRGdkBdj6GsbB61YUW2_QvETwpIkLVbIAGdSX5qmD6uCuNxzZNOGsC69R1jHzfGCDT34JQKj6NdXawze8YYGqKFDen86KfFQcWdrp42pGqBbIF0-pyBLKaKjpjuTrj0ozh9ASiuUsfDLTnt4lDC8mb4J3c9Xeq3wdn0CJSf7wyPQwPwGZ6k8rYQQe7L6n1zdH4DV_tHmc3rnKC4a34_jPTpPKxVSXgrbB5-MSzs");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Handbag</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$79.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFRU6uVnKLrZUj_QjwlqFhDy7BAJ_S-B69_6XtoqPH38DXn4i5-fhIygPs7ndjEPcRWmbU6HdV46-_2tYVvtAe4SMHSd-90j544s0rPXLRfuxi-ngaoqDcgEjEXSaL666dlGxnmGCMQkSD9HUff798lzWVH_J-hn0OmKJDGM6agOH_6SLJP7K1_ROFg94UYtxnSru3UkaZPCePL0tJO7dQYK_3DSSmZAPK4fEeXt0L8oD2hl17OQql8_DWO5mYHMEop2UetNu8QiX_");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Watch</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$99.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAtfxzyLS8qHnGjGu3VFx1oU7nsC-PLU0JuX4SbtIBSO-G6j5QC2UkHci37vhqF_VZ4XqIS6Tg4_ocfmKVz-q8HLoulIDF9kiqSl65L4ZuT6hOlqpW_rejd1A4nU6ksT58pKpO9JHiPsz6MAWI-Y6dzkf196gSXMl_0gygwt6LnBIqPHrQfIPS1Qyf8oc69lUTHpDIH0HjvkgSEw2SEGNSFNwP2YGr7LsbEyiQb7eD0dOh3JM_KNHl8HiMOTC4diWbI9CScZz9OpSMC");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Scarf</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$34.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZskADJ2aQyWwFG_NEtC3afHVL8SgQH-ohCRAVxfhTGWfsEOvfx-Fwhe2lnsW2L0udhKeAIWGDKyE5cxtHbVrWf57vJgOcqiZj8wkdKGsCY25v8zUYNBoYSBND0tJZkv7SDBbWWDME4OXfQU-x7ejjs0VaL9mzC9Yj9JhXDjsQNLl18uqiJqHdC47xyptnLF1xtN_o8UeoztGv-AHPXqzfFKyLONhDdnKjWFfJbPStXdg-2OR-SLcHZ7K0V341Lm8S86ZS4udFsdsp");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Hat</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$24.99</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Best Sellers</h2>
+            <div class="flex overflow-y-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+              <div class="flex items-stretch p-4 gap-3">
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-eK_Y1b91Zi2QpFp6eEmqGcf4ypqBFcZwan4dXweq_xPonEjDyjnnoLdHKNz4Lc2QCsUgsBI3YQAO6Gnu4TpSmvBBNX9tO6gS5ZLHRoP_LEVL_YGEOpvjoYE3EVCswcvSN27N33QUJgw4ICDn0I3l-mWJDxXC3e2_0uxxRNjaRFaD9qL_9rh95XWBZSgvC-SngZWDCcRtOkPZ6qy2t_UH41TTY-htuiaVtJV7gQIsuYCUFr3VUfuicCSiILmXlqf6NznhqiWsnByk");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Jeans</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$59.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBISfa5Nl8YMRCag7-5wT3TF7vMHA0e95BhuPYTjnGv920kOpn8jsc3GOQUn-SzYi55PiEbmnykjdS24GpNccrKHjjjpcaGcXFpPG6UOuDigrG49Mn1yojai3xTFaO65jdt8Tewycy3jg12chAVjgdaAqckyDt2LZxJ9Wcd8dz_bVnsQZKOpFH9ekyWYgi2NQaFXj7ITNSO1qAa0oI-J-u8gAu7EV3j6Z88qXj3WhzfdMcEoybf6TjnyYmT29seZdq3V7TSml233gyn");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Leather Jacket</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$149.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUzU5tyWUISMAwmuVdXV7Q3agyfWsVa-cN_27m_baoTg4rfehszgiX9wdHjqwDsxBez_H4dsbq_QiabXtjjTf0d9zJ-22yMV0QWhi_ZXdgQtb-7ORHFCMhpcmeDB1g7tTpGDlNalDwLD3fmwaOyWkbfej4PyS_pDoBBg51iBS-JkrJU_U8daRWN581GIxO8WFUCh0csC4-SIOH-c0HufuXk-U6K6oo5-aCHaT2xkQKccFJ3e7jN5WYhooD0V_5DXeQQCRQEcbwbKVj");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Boots</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$89.99</p>
+                  </div>
+                </div>
+                <div class="flex h-full flex-1 flex-col gap-4 rounded-lg min-w-40">
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl flex flex-col"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcUpE_wIp53ov5YytpDP-yqELT6My_DBGD2aW9rfB9jf9IRXKouZo4nguxrXxYjP8frVBoiWFy2Lefjo83OLTs9ekHQ4zv5Jf9WM6y_J77Xawzx3rKitQBPvxjLMrFg01mWcvljtROL63Ce_WYGg2Uz5HFKa6Zev9RnJME7L63bKCjo-UwGvkJWah0TPv02jmYfZYz6yHG4mtbpehk93gFPWQ-vi77xM6XLq8377ryZDvbwha2S3exKzWkBgAmoS5adhWFMQFvruej");'
+                  ></div>
+                  <div>
+                    <p class="text-white text-base font-medium leading-normal">Sneakers</p>
+                    <p class="text-[#8e99cc] text-sm font-normal leading-normal">$79.99</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="flex justify-center">
+          <div class="flex max-w-[960px] flex-1 flex-col">
+            <footer class="flex flex-col gap-6 px-5 py-10 text-center @container">
+              <div class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+                <a class="text-[#8e99cc] text-base font-normal leading-normal min-w-40" href="#">Customer Service</a>
+                <a class="text-[#8e99cc] text-base font-normal leading-normal min-w-40" href="#">Company Information</a>
+                <a class="text-[#8e99cc] text-base font-normal leading-normal min-w-40" href="#">Privacy Policy</a>
+                <a class="text-[#8e99cc] text-base font-normal leading-normal min-w-40" href="#">Terms of Service</a>
+              </div>
+              <div class="flex flex-wrap justify-center gap-4">
+                <a href="#">
+                  <div class="text-[#8e99cc]" data-icon="TwitterLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M247.39,68.94A8,8,0,0,0,240,64H209.57A48.66,48.66,0,0,0,168.1,40a46.91,46.91,0,0,0-33.75,13.7A47.9,47.9,0,0,0,120,88v6.09C79.74,83.47,46.81,50.72,46.46,50.37a8,8,0,0,0-13.65,4.92c-4.31,47.79,9.57,79.77,22,98.18a110.93,110.93,0,0,0,21.88,24.2c-15.23,17.53-39.21,26.74-39.47,26.84a8,8,0,0,0-3.85,11.93c.75,1.12,3.75,5.05,11.08,8.72C53.51,229.7,65.48,232,80,232c70.67,0,129.72-54.42,135.75-124.44l29.91-29.9A8,8,0,0,0,247.39,68.94Zm-45,29.41a8,8,0,0,0-2.32,5.14C196,166.58,143.28,216,80,216c-10.56,0-18-1.4-23.22-3.08,11.51-6.25,27.56-17,37.88-32.48A8,8,0,0,0,92,169.08c-.47-.27-43.91-26.34-44-96,16,13,45.25,33.17,78.67,38.79A8,8,0,0,0,136,104V88a32,32,0,0,1,9.6-22.92A30.94,30.94,0,0,1,167.9,56c12.66.16,24.49,7.88,29.44,19.21A8,8,0,0,0,204.67,80h16Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+                <a href="#">
+                  <div class="text-[#8e99cc]" data-icon="FacebookLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+                <a href="#">
+                  <div class="text-[#8e99cc]" data-icon="InstagramLogo" data-size="24px" data-weight="regular">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24px" height="24px" fill="currentColor" viewBox="0 0 256 256">
+                      <path
+                        d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"
+                      ></path>
+                    </svg>
+                  </div>
+                </a>
+              </div>
+              <p class="text-[#8e99cc] text-base font-normal leading-normal">@2024 ShopSmart. All rights reserved.</p>
+            </footer>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
